@@ -10,13 +10,11 @@ I am a **Data Analyst & Data Engineer Trainee** passionate about transforming ra
 
 ---
 
-## 🌐 Socials & Contact:
+## 🌐 Socials & Contact
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](www.linkedin.com/in/abdallah-mahmoud-6a9058308)
-[![Portfolio](https://img.shields.io/badge/Portfolio-121013?style=for-the-badge&logo=HTML5&logoColor=white)](https://asoussa.github.io/My-web/home.html)
-[![Email](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](abdallahsoussa123@gmail.com)
-
----
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abdallah-mahmoud-6a9058308)
+[![Portfolio](https://img.shields.io/badge/Portfolio-121013?style=for-the-badge&logo=githubpages&logoColor=white)](https://asoussa.github.io/My-web/home.html)
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:abdallahsoussa123@gmail.com)
 
 ## 💻 Tech Stack:
 
